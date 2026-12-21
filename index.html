@@ -831,7 +831,7 @@
 <section id="projets">
 <div class="section-label"><i class="fa-solid fa-folder-open"></i> Réalisations</div>
 <h2 class="section-title">Projets clés</h2>
-<p class="section-sub">18 mois de stage et d'alternance chez UWAVE (fabricant B2B de systèmes LED UV, marchés international).</p>
+<p class="section-sub">18 mois de stage et d'alternance chez UWAVE (fabricant B2B de systèmes LED UV, marchés internationaux).</p>
 <div class="projects-grid">
 <div class="project-card featured">
 <div class="project-visual" style="background:linear-gradient(135deg, #0d2e2f 0%, #134545 55%, #1a7a4a 100%);"><div class="pv-icon"><i class="fa-solid fa-globe"></i></div><div class="pv-kpis"><div class="pv-kpi"><span class="pv-val">+41%</span><span class="pv-lbl">trafic organique</span></div><div class="pv-sep"></div><div class="pv-kpi"><span class="pv-val">×6 DE</span><span class="pv-lbl">clics organiques</span></div></div><div class="pv-tag">SEO International · Hreflang · GA4 · Semrush</div></div>
@@ -959,7 +959,7 @@
 <h2 class="section-title">Résultats mesurables</h2>
 <p class="section-sub">Données réelles issues des outils utilisés chez UWAVE — Semrush, Google Search Console, Google Ads.</p>
 <div style="margin-bottom:48px">
-<div style="font-size:13px;font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:8px;color:var(--gray)"><i class="fa-solid fa-shield-halved" style="color:var(--green)"></i> Audit SEO Semrush — Before / After</div>
+<div style="font-size:13px;font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:8px;color:var(--gray)"><i class="fa-solid fa-shield-halved" style="color:var(--green)"></i> Audit SEO Semrush : avant / après</div>
 <div class="ba-wrap">
 <div class="ba-box">
 <div class="ba-lbl"><i class="fa-solid fa-circle-xmark" style="color:#c0392b"></i> Avant — Avril 2024</div>
@@ -1015,9 +1015,9 @@
 <section id="creations">
 <div class="section-label"><i class="fa-solid fa-palette"></i> Créations de contenu</div>
 <h2 class="section-title">Contenus &amp; supports créés</h2>
-<p class="section-sub">Carousels LinkedIn, newsletters B2B, supports salon et documents print conçus pour UWAVE.</p>
+<p class="section-sub">Carrousels LinkedIn, newsletters B2B, supports salon et documents print conçus pour UWAVE.</p>
 <div style="margin-bottom:44px">
-<div style="font-size:13px;font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:8px;color:var(--gray)"><i class="fa-brands fa-linkedin" style="color:#0077b5"></i> Carousels LinkedIn — Stratégie de contenu B2B</div>
+<div style="font-size:13px;font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:8px;color:var(--gray)"><i class="fa-brands fa-linkedin" style="color:#0077b5"></i> Carrousels LinkedIn — Stratégie de contenu B2B</div>
 <div class="carousel-grid">
 <div class="carousel-item">
 <div class="ci-header" style="background:var(--accent)"><i class="fa-solid fa-sun"></i> UV-A Rays (EN)</div>
@@ -1098,7 +1098,7 @@ Création d’une newsletter technique B2B en anglais.</p>
               style="width:100%;height:100%;object-fit:cover;display:block;">
             <div style="display:none;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:rgba(255,255,255,0.35);width:100%;height:100%;">
               <i class="fa-solid fa-industry" style="font-size:36px"></i>
-              <span style="font-size:12px;text-align:center">Stand UWAVE · Global Industrie Lyon 2025<br><span style="font-size:10px;opacity:.6">Remplacer src par le chemin de ta photo</span></span>
+              <span style="font-size:12px;text-align:center">Stand UWAVE · Global Industrie Lyon 2025</span>
             </div>
           </div>
           <!-- Photo 2 -->
@@ -1306,7 +1306,7 @@ Création d’une newsletter technique B2B en anglais.</p>
       <div style="display:flex;flex-direction:column;gap:14px">
         <div style="background:var(--lightgray);border-radius:10px;padding:16px">
           <div style="font-size:11px;color:var(--accent);font-weight:600;margin-bottom:4px">2024 – 2025 · INSEEC</div>
-          <div style="font-weight:600;font-size:14px;margin-bottom:2px">MSC Communication Digitale & Social Media</div>
+          <div style="font-weight:600;font-size:14px;margin-bottom:2px">MSc Communication Digitale & Social Media</div>
           <div style="font-size:12px;color:var(--gray)">Titre RNCP N°34577 — Niveau 7</div>
         </div>
         <div style="background:var(--lightgray);border-radius:10px;padding:16px">
@@ -1426,8 +1426,8 @@ Création d’une newsletter technique B2B en anglais.</p>
     const text = el.textContent.trim();
     const num = parseFloat(text.replace(/[^0-9.]/g, ''));
     if (isNaN(num)) return;
-    const suffix = text.replace(/[0-9.]/g, '');
     const prefix = text.match(/^[^0-9]*/)[0];
+    const suffix = text.match(/[^0-9.]*$/)[0];
     const start = performance.now();
     (function step(now) {
       const p = Math.min((now - start) / duration, 1);
